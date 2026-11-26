@@ -1,3 +1,5 @@
+> **Historical document.** These Terminal-era instructions are retired. Original position USDDD is minted at activation and held in the position wallet. Mint-on-withdraw applies to accrued USDDD. See the [current whitepaper](WHITEPAPER.md#fund-positions-and-usddd-issuance) and the [live Fund Network](https://usddd.digdug.do/fund).
+
 # **FUND_NETWORK.md**
 
 User Instructions for Position Creation in the DIGDUG.DO Fund Network
