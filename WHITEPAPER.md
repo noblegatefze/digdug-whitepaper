@@ -24,7 +24,9 @@ The original accounting principle still applies. Keep a record of the underlying
 
 ## Fund positions and USDDD issuance
 
-The [Fund Network](https://usddd.digdug.do/fund) provides live position and receipt information. The USDDD for an original Fund position is minted at activation and held in the position wallet. Accrued USDDD is accounted for separately and minted when it is withdrawn under the applicable position terms. Fund records establish position terms and status. BNB Chain transaction records show actual issuance and transfers.
+New Fund positions and deposits are closed. Existing positions remain available through the Fund Network. Withdrawals are subject to the applicable position terms and require the Fund administrator to unlock the position. If you already sent USDT to a Fund deposit address, email usddd@digdug.do for manual review.
+
+The [Fund Network](https://fund.digdug.do/) provides live position and receipt information. The USDDD for an original Fund position is minted at activation and held in the position wallet. Accrued USDDD is accounted for separately and minted when it is withdrawn under the applicable position terms. Fund records establish position terms and status. BNB Chain transaction records show actual issuance and transfers.
 
 ## Protocol evolution
 
