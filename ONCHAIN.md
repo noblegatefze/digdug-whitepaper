@@ -1,3 +1,5 @@
+> **Historical document.** This is a historical architecture reference. For current Fund issuance, including the distinction between position USDDD and accrued USDDD, see the [current whitepaper](WHITEPAPER.md#fund-positions-and-usddd-issuance). Use deployed contracts and transaction records to verify on-chain events.
+
 # ON-CHAIN ARCHITECTURE  
 Deterministic Contract Design and Verifiable State for DIGDUG.DO
 
