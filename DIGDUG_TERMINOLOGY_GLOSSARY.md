@@ -1,3 +1,5 @@
+> **Historical document.** This glossary covers the Zero Phase Terminal and Scan. For current Flatverse surfaces and the scope of mint-on-withdraw, see the [current whitepaper](WHITEPAPER.md).
+
 # DIGDUG.DO TERMINOLOGY GLOSSARY  
 Authoritative Definitions for Protocol Semantics
 
