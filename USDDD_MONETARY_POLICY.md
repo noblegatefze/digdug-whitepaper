@@ -1,3 +1,5 @@
+> **Historical document.** This historical policy describes the original design. In the current Fund Network, mint-on-withdraw applies to accrued USDDD. Original position USDDD is minted at activation and held in the position wallet. See the [current whitepaper](WHITEPAPER.md#fund-positions-and-usddd-issuance).
+
 # USDDD MONETARY POLICY  
 A Deterministic Fuel and Accounting Framework for DIGDUG.DO
 
